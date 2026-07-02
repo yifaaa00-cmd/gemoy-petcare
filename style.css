@@ -1,0 +1,481 @@
+/* ===========================
+   CSS GEMOY PETCARE
+=========================== */
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:#F8FFF8;
+}
+
+/* Header */
+
+header{
+    background-color:#ffffff;
+    padding:15px 50px;
+    border-bottom:2px solid #8FD694;
+}
+
+.container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    width:180px;
+}
+
+/* Menu */
+
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+nav ul li{
+    display:inline-block;
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:#5DBB63;
+}
+
+/* Hero */
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:60px;
+}
+
+.hero-text{
+    width:45%;
+}
+
+.hero-text h1{
+    color:#5DBB63;
+    font-size:40px;
+}
+
+.hero-text p{
+    color:#555;
+    line-height:28px;
+}
+
+.hero-image img{
+    width:420px;
+}
+
+/* Button */
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#5DBB63;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#42994B;
+}
+
+/* Langkah */
+
+.langkah{
+    text-align:center;
+    padding:50px;
+}
+
+.langkah h2{
+    color:#5DBB63;
+}
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+}
+
+.card{
+    width:220px;
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#5DBB63;
+    font-size:30px;
+}
+
+/* Footer */
+
+footer{
+    margin-top:40px;
+    background:#5DBB63;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+/* =====================
+PROFIL
+===================== */
+
+.profil{
+
+display:flex;
+
+justify-content:space-around;
+
+align-items:center;
+
+padding:50px;
+
+}
+
+.profil-text{
+
+width:55%;
+
+}
+
+.profil-text h1{
+
+color:#5DBB63;
+
+}
+
+.profil-text h2{
+
+color:#444;
+
+margin-top:25px;
+
+}
+
+.profil-text p{
+
+line-height:28px;
+
+color:#555;
+
+}
+
+.profil-image img{
+
+width:350px;
+
+border-radius:20px;
+
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+
+}
+/* =======================
+LOGIN
+======================= */
+
+.login{
+
+display:flex;
+
+justify-content:space-around;
+
+align-items:center;
+
+padding:60px;
+
+}
+
+.login-image img{
+
+width:350px;
+
+border-radius:20px;
+
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+
+}
+
+.login-form{
+
+width:35%;
+
+background:white;
+
+padding:30px;
+
+border-radius:15px;
+
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+
+}
+
+.login-form h1{
+
+color:#5DBB63;
+
+text-align:center;
+
+}
+
+.login-form input[type=text],
+.login-form input[type=password]{
+
+width:100%;
+
+padding:12px;
+
+border:1px solid #ccc;
+
+border-radius:8px;
+
+}
+
+.login-form p{
+
+text-align:center;
+
+}
+/* =======================
+RESPONSIVE
+======================= */
+
+@media screen and (max-width:768px){
+
+.container{
+
+display:block;
+
+text-align:center;
+
+}
+
+nav ul li{
+
+display:block;
+
+margin:15px 0;
+
+}
+
+.hero,
+.profil,
+.login{
+
+display:block;
+
+text-align:center;
+
+}
+
+.hero-text,
+.profil-text,
+.login-form{
+
+width:100%;
+
+}
+
+.hero-image img,
+.profil-image img,
+.login-image img{
+
+width:250px;
+
+margin-top:20px;
+
+}
+
+.card-container{
+
+display:block;
+
+}
+
+.card{
+
+margin:20px auto;
+
+}
+
+}
+/* ======================
+LAYANAN
+====================== */
+
+.layanan{
+
+padding:50px;
+
+text-align:center;
+
+}
+
+.layanan h2{
+
+color:#5DBB63;
+
+margin-bottom:30px;
+
+}
+
+.layanan-container{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+}
+
+.layanan-card{
+
+width:280px;
+
+background:white;
+
+padding:20px;
+
+border-radius:15px;
+
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+
+}
+
+.layanan-card img{
+
+width:100px;
+
+margin-bottom:15px;
+
+}
+
+.layanan-card h3{
+
+color:#5DBB63;
+
+}
+
+.layanan-card p{
+
+color:#555;
+
+}
+/* ======================
+FOOTER
+====================== */
+
+footer{
+
+background:#5DBB63;
+
+color:white;
+
+padding:40px;
+
+margin-top:50px;
+
+text-align:center;
+
+}
+
+footer h3{
+
+margin-bottom:10px;
+
+}
+
+footer p{
+
+line-height:28px;
+
+}
+
+footer hr{
+
+margin:20px auto;
+
+width:60%;
+
+border:1px solid white;
+
+}
+.card:hover{
+
+transform:translateY(-8px);
+
+transition:0.3s;
+
+}
+
+.layanan-card:hover{
+
+transform:scale(1.05);
+
+transition:0.3s;
+
+}
+
+.btn:hover{
+
+background:#42994B;
+
+transition:0.3s;
+
+}
+@media screen and (max-width:768px){
+
+.container,
+.hero,
+.login,
+.profil,
+.layanan-container,
+.card-container{
+
+display:block;
+
+text-align:center;
+
+}
+
+.hero-text,
+.profil-text,
+.login-form{
+
+width:100%;
+
+}
+
+.hero-image img,
+.profil-image img,
+.login-image img{
+
+width:250px;
+
+margin-top:20px;
+
+}
+
+.logo{
+
+width:150px;
+
+}
+
+}
